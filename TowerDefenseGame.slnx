@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TowerDefense.Library/TowerDefense.Library.csproj" Id="b63e2607-deb6-4520-9bec-f792da339fdd" />
+  <Project Path="TowerDefense/TowerDefense.csproj" Id="141cdeb9-1ddd-4afc-840b-07bd4f10be8e" />
+</Solution>
